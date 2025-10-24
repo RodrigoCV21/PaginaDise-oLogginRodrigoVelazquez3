@@ -1,0 +1,217 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: "Roboto", sans-serif;
+}
+
+
+main{
+    width: 100%;
+    min-height: 100vh; 
+    background: linear-gradient(135deg, red, #3f2b96);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px; 
+    /* Padding para que no se pegue a los bordes en telefono */
+}
+
+
+.card{
+    width: 100%;
+    max-width: 420px; /*  ancho de el cuadro blanco para el formulario */
+    height: auto; /* la altura sea automática */
+    background-color: white;
+    border-radius: 20px; 
+    padding: 40px 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-align: center; 
+}
+
+
+.home-link {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    height: auto;
+    
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3f2b96; 
+    margin-bottom: 20px;
+    position: absolute;
+    top: 5pc;
+    padding: 20px 30pc; 
+    align-items: center;
+    justify-content: center;
+}
+
+.cabeza h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.cabeza p {
+    font-size: 16px;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+.login-formulario {
+    text-align: left; 
+}
+
+.form-group {
+    margin-bottom: 20px; /* espacio entre cada parte de inputs en el formulario */
+    
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+
+
+
+/* configuracion de los cuadros de entrada de el formulario*/
+
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9; 
+    
+}
+
+
+
+
+
+
+/*Div para la parte de el boton de remember contrasena*/
+.form-opcoines {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+
+/*configuracion letras de el remember*/
+.form-opcoines .recordar {
+    display: flex;
+    align-items: center;
+    color: #666;
+}
+
+
+/*separacion horizontal de el checkbox y el texo*/
+
+.form-opcoines .recordar input {
+    margin-right: 10px;
+}
+
+
+
+/* configuracion para las letras de el forgot password*/
+
+.form-opcoines .olvidaste-password {
+    color: #3f2b96;
+    text-decoration: none;
+}
+
+.form-opcoines .olvidaste-password:hover {
+    text-decoration: underline;
+}
+
+/* Estilos de los Botones */
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Espacio entre el ícono de Google y el texto */
+    transition: background-color 0.3s ease;
+}
+
+.btn-signin {
+    background-color: #4a47a3; 
+    color: white;
+    margin-bottom: 15px;
+}
+
+.btn-signin:hover {
+    background-color: #3f2b96;
+}
+
+.btn-google {
+    background-color: #fff;
+    color: #555;
+    border: 1px solid #ddd;
+}
+
+.btn-google:hover {
+    background-color: #f9f9f9;
+}
+
+.btn-google svg {
+    /* El SVG ya tiene tamaño, pero por si acaso */
+    width: 20px; 
+    height: 20px;
+}
+
+
+
+
+
+
+/* Pie de la tarjeta */
+.pie-tarjeta {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #666;
+   
+}
+
+.pie-tarjeta a {
+    color: blue;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.pie-tarjeta a:hover {
+    text-decoration: underline;
+}
